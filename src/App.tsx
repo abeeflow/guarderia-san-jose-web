@@ -2,7 +2,6 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import WhatsAppButton from './components/WhatsAppButton';
 import Home from './pages/Home';
-import Enrollment from './pages/Enrollment';
 
 // Contexts
 import { AuthProvider } from './admin/context/AuthProvider';
@@ -35,7 +34,6 @@ function App() {
                   <Header />
                   <Routes>
                     <Route path="/" element={<Home />} />
-                    <Route path="/enrollment" element={<Enrollment />} />
                   </Routes>
                 </div>
               }
